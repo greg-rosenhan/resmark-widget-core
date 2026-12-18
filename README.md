@@ -16,6 +16,7 @@ commit API keys, tokens, or client data here.**
 | Module | Folder | Latest | Pinned commit | Used by |
 |---|---|---|---|---|
 | Product card | `product-card/` | 0.1.0 (pilot) | `9041682` | Resmark Product Widget - Core Pilot |
+| Availability | `availability/` | 0.1.0 (pilot) | `b1b5403` | Resmark Departures Board, Resmark List View - Core Pilot |
 
 ## How a widget loads a core
 
@@ -51,6 +52,7 @@ in the widget's own folder in ResmarkWidgets, as `product.js`.
 | Module | Version | Commit | Date | Notes |
 |---|---|---|---|---|
 | product-card | 0.1.0 | `90416827c1c897eb2ea37fde0863e70c8a876134` | 2026-12-17 | Pilot. Resmark Product Widget behavior (2026-12-04 build), unchanged. |
+| availability | 0.1.0 | `b1b5403e6026b8b68ca18508604842ab0c05d9eb` | 2026-12-18 | Resmark login, ListView/search paging, seat-status rules, fake-UTC helpers. Moved unchanged from the list view. |
 
 ## Releasing a change
 
